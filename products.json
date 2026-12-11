@@ -1,0 +1,7 @@
+{
+  "laptop": {"price_egp": 25000, "stock": 4, "category": "electronics"},
+  "headphones": {"price_egp": 1200, "stock": 15, "category": "electronics"},
+  "notebook": {"price_egp": 45, "stock": 120, "category": "stationery"},
+  "backpack": {"price_egp": 650, "stock": 0, "category": "bags"},
+  "water bottle": {"price_egp": 150, "stock": 30, "category": "kitchen"}
+}
